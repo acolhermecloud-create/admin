@@ -9,8 +9,8 @@ const RootLayout = ({ children }) => {
     <>
       <ThemeProvider theme={theme}>
         <Head>
-          <title>Kaixinha</title>
-          <meta name="description" content="Painel admin para gerenciamento do sistema Kaixinha." />
+          <title>Acolher</title>
+          <meta name="description" content="Painel admin para gerenciamento do sistema Acolher." />
           <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
           <link rel="icon" href="/favicon.ico" type="image/x-icon" />
