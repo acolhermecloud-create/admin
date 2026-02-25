@@ -75,7 +75,7 @@ export default function Home() {
     { title: "Faturamento Total", convert: true, value: dashboardData.totalRevenue, icon: <AttachMoney fontSize="large" color="primary" /> },
     { title: "Faturamento clientes", convert: true, value: dashboardData.totalRevenueCustomers, icon: <People fontSize="large" color="primary" /> },
     { title: "Taxas Coletadas", convert: true, value: dashboardData.feeCollection, icon: <Receipt fontSize="large" color="primary" /> },
-    { title: "Faturamento Kaixinhas", convert: true, value: dashboardData.totalDigitalStickers, icon: <CardGiftcard fontSize="large" color="primary" /> },
+    { title: "Faturamento Campanhas", convert: true, value: dashboardData.totalDigitalStickers, icon: <CardGiftcard fontSize="large" color="primary" /> },
     { title: "Lucro", convert: true, value: dashboardData.profit, icon: <TrendingUp fontSize="large" color="success" /> },
     { title: "Taxa de Conversão", convert: false, value: `${dashboardData.conversionRate.toFixed(2)}%`, icon: <Sync fontSize="large" color="primary" /> },
     { title: "Clientes", convert: false, value: dashboardData.totalUsers, icon: <Person fontSize="large" color="primary" /> },
